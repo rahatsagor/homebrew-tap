@@ -1,6 +1,6 @@
 cask "tovri" do
-  version "0.7.1"
-  sha256 "21765c20cdc21030982fdee95cadce3fc74f85c4d22cd11f0638cf43782de81a"
+  version "0.8.1"
+  sha256 "030c065e1f011568d9dc7d93b67713187f85b819da64f4274e333535583dd48c"
 
   url "https://github.com/rahatsagor/Tovri/releases/download/v#{version}/Tovri-#{version}.zip"
   name "Tovri"
