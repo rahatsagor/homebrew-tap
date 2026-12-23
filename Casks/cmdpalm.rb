@@ -1,6 +1,6 @@
 cask "cmdpalm" do
-  version "1.1.0"
-  sha256 "cff3c9f8936b60fb15c7a001dba9bcf539e03a9e78bbec6c6af3bf7c7e814930"
+  version "1.2.0"
+  sha256 "30e4173b759ce61ff537aad5283f7991b2ea4fb119d24f769f00462bb847b1ee"
 
   url "https://github.com/rahatsagor/CmdPalm/releases/download/v#{version}/CmdPalm-#{version}.zip"
   name "CmdPalm"
